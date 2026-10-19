@@ -52,12 +52,6 @@ def convert(path):
             ],
         )
 
-    for waypoint in gpx.waypoints:
-        kml.newpoint(
-            name=waypoint.name or "Waypoint",
-            coords=[(waypoint.longitude, waypoint.latitude, waypoint.elevation or 0)],
-        )
-
     kml.save(kml_path)
     kml.savekmz(kmz_path)
     os.utime(kml_path, (gpx_mtime, gpx_mtime))
