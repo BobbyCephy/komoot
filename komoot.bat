@@ -6,7 +6,8 @@ set gpx=%folder%\gpx
 if not exist %gpx% mkdir %gpx%
 cd /d %gpx%
 if exist credentials.json del credentials.json
-komootgpx -s -r -m Robert.Kampf@gmx.de -p Golden.44x2 -a -o %gpx%
+if defined KOMOOT_PASSWORD set login=-m "%KOMOOT_EMAIL%" -p "%KOMOOT_PASSWORD%"
+komootgpx -s -r %login% -a -o %gpx%
 python "%~dp0gpx_to_kml.py" %gpx%\*.gpx
 if exist credentials.json del credentials.json
 start "" "%folder%"
