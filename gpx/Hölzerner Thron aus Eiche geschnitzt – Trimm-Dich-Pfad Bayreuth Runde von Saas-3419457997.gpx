@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" version="1.1" creator="Robert Kampf">
+  <metadata>
+    <name>Hölzerner Thron aus Eiche geschnitzt – Trimm-Dich-Pfad Bayreuth Runde von Saas</name>
+    <desc>Distance: 2.183km, Estimated duration: 0.62h, Elevation up: 52.9258288488046m, Elevation down: 52.9258288488046m, Grade: easy</desc>
+    <author>
+      <name>Robert Kampf</name>
+      <link href="https://www.komoot.de/user/4125295338453">
+        <text>View Robert Kampf's Profile on Komoot</text>
+      </link>
+    </author>
+    <link href="https://www.komoot.de/tour/3419457997">
+      <text>View tour on Komoot</text>
+    </link>
+  </metadata>
+  <wpt lat="49.928562" lon="11.548437">
+    <name>Parking</name>
+    <cmt></cmt>
+    <desc>Free</desc>
+    <src>Komoot</src>
+    <type>POI</type>
+  </wpt>
+  <wpt lat="49.92714" lon="11.548076">
+    <ele>407.4</ele>
+    <name>Wooden Throne Carved from Oak</name>
+    <cmt>https://d2exd72xrrp1s7.cloudfront.net/www/000/1k8/1h/1hfb56fmd0k3o3gpigm7l1chb4yr8mz2f-uhi71568987/0</cmt>
+    <desc>Bernd 68er: In einem Stück aus einer Eiche herausgearbeitet.
+――――――――――
+Leonie: Rastplatz</desc>
+    <src>Komoot</src>
+    <link href="https://www.komoot.de/highlight/6578073">
+      <text>View POI on Komoot</text>
+    </link>
+    <type>Highlight</type>
+  </wpt>
+  <wpt lat="49.92537" lon="11.547299">
+    <ele>437.4</ele>
+    <name>Trimm-Dich Trail Bayreuth</name>
+    <cmt>https://d2exd72xrrp1s7.cloudfront.net/www/000/1k3/1w/1wyjlukynp981d4ep8ox20jhs30f8n34e-uhi6355861/0</cmt>
+    <desc></desc>
+    <src>Komoot</src>
+    <link href="https://www.komoot.de/highlight/827977">
+      <text>View POI on Komoot</text>
+    </link>
+    <type>Highlight</type>
+  </wpt>
+  <trk>
+    <name>Hölzerner Thron aus Eiche geschnitzt – Trimm-Dich-Pfad Bayreuth Runde von Saas</name>
+    <desc>Distance: 2.183km, Estimated duration: 0.62h, Elevation up: 52.9258288488046m, Elevation down: 52.9258288488046m, Grade: easy</desc>
+    <link href="https://www.komoot.de/tour/3419457997">
+      <text>View tour on Komoot</text>
+    </link>
+    <trkseg>
+      <trkpt lat="49.928569" lon="11.548444">
+        <ele>367.3</ele>
+        <time>2026-12-08T13:02:58.892000Z</time>
+      </trkpt>
+      <trkpt lat="49.92849" lon="11.548635">
+        <ele>367.5</ele>
+        <time>2026-12-08T13:03:14.104000Z</time>
+      </trkpt>
+      <trkpt lat="49.928281" lon="11.548461">
+        <ele>367.8</ele>
+        <time>2026-12-08T13:03:39.069000Z</time>
+      </trkpt>
+      <trkpt lat="49.927838" lon="11.548323">
+        <ele>368.9</ele>
+        <time>2026-12-08T13:04:27.974000Z</time>
+      </trkpt>
+      <trkpt lat="49.927433" lon="11.548244">
+        <ele>370.4</ele>
+        <time>2026-12-08T13:05:14.243000Z</time>
+      </trkpt>
+      <trkpt lat="49.927144" lon="11.548059">
+        <ele>372</ele>
+        <time>2026-12-08T13:05:50.887000Z</time>
+      </trkpt>
+      <trkpt lat="49.926779" lon="11.547826">
+        <ele>374.3</ele>
+        <time>2026-12-08T13:06:38.627000Z</time>
+      </trkpt>
+      <trkpt lat="49.926278" lon="11.547533">
+        <ele>378</ele>
+        <time>2026-12-08T13:07:44.682000Z</time>
+      </trkpt>
+      <trkpt lat="49.925906" lon="11.547379">
+        <ele>380.5</ele>
+        <time>2026-12-08T13:08:31.905000Z</time>
+      </trkpt>
+      <trkpt lat="49.925574" lon="11.547406">
+        <ele>382.9</ele>
+        <time>2026-12-08T13:09:13.222000Z</time>
+      </trkpt>
+      <trkpt lat="49.925374" lon="11.547446">
+        <ele>384.4</ele>
+        <time>2026-12-08T13:09:38.572000Z</time>
+      </trkpt>
+      <trkpt lat="49.924946" lon="11.54757">
+        <ele>387.5</ele>
+        <time>2026-12-08T13:10:32.895000Z</time>
+      </trkpt>
+      <trkpt lat="49.92466" lon="11.548155">
+        <ele>391.1</ele>
+        <time>2026-12-08T13:11:32.366000Z</time>
+      </trkpt>
+      <trkpt lat="49.924457" lon="11.548498">
+        <ele>393.4</ele>
+        <time>2026-12-08T13:12:10.170000Z</time>
+      </trkpt>
+      <trkpt lat="49.923873" lon="11.548663">
+        <ele>398.3</ele>
+        <time>2026-12-08T13:13:26.187000Z</time>
+      </trkpt>
+      <trkpt lat="49.923306" lon="11.548065">
+        <ele>404.4</ele>
+        <time>2026-12-08T13:14:55.361000Z</time>
+      </trkpt>
+      <trkpt lat="49.923145" lon="11.547964">
+        <ele>406</ele>
+        <time>2026-12-08T13:15:18.103000Z</time>
+      </trkpt>
+      <trkpt lat="49.922535" lon="11.547938">
+        <ele>410.8</ele>
+        <time>2026-12-08T13:16:35.495000Z</time>
+      </trkpt>
+      <trkpt lat="49.92229" lon="11.547814">
+        <ele>412.3</ele>
+        <time>2026-12-08T13:17:06.579000Z</time>
+      </trkpt>
+      <trkpt lat="49.922107" lon="11.547816">
+        <ele>413.2</ele>
+        <time>2026-12-08T13:17:27.985000Z</time>
+      </trkpt>
+      <trkpt lat="49.922006" lon="11.547853">
+        <ele>413.7</ele>
+        <time>2026-12-08T13:17:40.028000Z</time>
+      </trkpt>
+      <trkpt lat="49.921995" lon="11.547783">
+        <ele>413.8</ele>
+        <time>2026-12-08T13:17:45.166000Z</time>
+      </trkpt>
+      <trkpt lat="49.922076" lon="11.547611">
+        <ele>414.3</ele>
+        <time>2026-12-08T13:18:00.615000Z</time>
+      </trkpt>
+      <trkpt lat="49.92219" lon="11.547107">
+        <ele>415</ele>
+        <time>2026-12-08T13:18:37.620000Z</time>
+      </trkpt>
+      <trkpt lat="49.922283" lon="11.546493">
+        <ele>415</ele>
+        <time>2026-12-08T13:19:18.365000Z</time>
+      </trkpt>
+      <trkpt lat="49.922282" lon="11.54637">
+        <ele>414.8</ele>
+        <time>2026-12-08T13:19:26.600000Z</time>
+      </trkpt>
+      <trkpt lat="49.922281" lon="11.546043">
+        <ele>414.2</ele>
+        <time>2026-12-08T13:19:48.854000Z</time>
+      </trkpt>
+      <trkpt lat="49.922218" lon="11.545719">
+        <ele>413.7</ele>
+        <time>2026-12-08T13:20:11.801000Z</time>
+      </trkpt>
+      <trkpt lat="49.922104" lon="11.545317">
+        <ele>412.9</ele>
+        <time>2026-12-08T13:20:41.693000Z</time>
+      </trkpt>
+      <trkpt lat="49.922205" lon="11.544735">
+        <ele>411.3</ele>
+        <time>2026-12-08T13:21:23.750000Z</time>
+      </trkpt>
+      <trkpt lat="49.922257" lon="11.544106">
+        <ele>408.6</ele>
+        <time>2026-12-08T13:22:10.122000Z</time>
+      </trkpt>
+      <trkpt lat="49.922372" lon="11.54372">
+        <ele>406.3</ele>
+        <time>2026-12-08T13:22:42.189000Z</time>
+      </trkpt>
+      <trkpt lat="49.9226" lon="11.543212">
+        <ele>402.1</ele>
+        <time>2026-12-08T13:23:30.254000Z</time>
+      </trkpt>
+      <trkpt lat="49.922721" lon="11.543076">
+        <ele>400.4</ele>
+        <time>2026-12-08T13:23:48.575000Z</time>
+      </trkpt>
+      <trkpt lat="49.922926" lon="11.542647">
+        <ele>396.3</ele>
+        <time>2026-12-08T13:24:31.042000Z</time>
+      </trkpt>
+      <trkpt lat="49.922953" lon="11.542355">
+        <ele>394</ele>
+        <time>2026-12-08T13:24:54.568000Z</time>
+      </trkpt>
+      <trkpt lat="49.923428" lon="11.54202">
+        <ele>388</ele>
+        <time>2026-12-08T13:25:58.513000Z</time>
+      </trkpt>
+      <trkpt lat="49.923702" lon="11.541959">
+        <ele>385.3</ele>
+        <time>2026-12-08T13:26:31.396000Z</time>
+      </trkpt>
+      <trkpt lat="49.923898" lon="11.54206">
+        <ele>383.7</ele>
+        <time>2026-12-08T13:26:55.312000Z</time>
+      </trkpt>
+      <trkpt lat="49.92427" lon="11.542411">
+        <ele>381</ele>
+        <time>2026-12-08T13:27:44.472000Z</time>
+      </trkpt>
+      <trkpt lat="49.92451" lon="11.54305">
+        <ele>378.5</ele>
+        <time>2026-12-08T13:28:37.148000Z</time>
+      </trkpt>
+      <trkpt lat="49.92458" lon="11.543696">
+        <ele>376.7</ele>
+        <time>2026-12-08T13:29:23.061000Z</time>
+      </trkpt>
+      <trkpt lat="49.924758" lon="11.544179">
+        <ele>375.4</ele>
+        <time>2026-12-08T13:30:01.551000Z</time>
+      </trkpt>
+      <trkpt lat="49.924862" lon="11.54446">
+        <ele>375</ele>
+        <time>2026-12-08T13:30:23.353000Z</time>
+      </trkpt>
+      <trkpt lat="49.925419" lon="11.545124">
+        <ele>375</ele>
+        <time>2026-12-08T13:31:33.867000Z</time>
+      </trkpt>
+      <trkpt lat="49.925377" lon="11.547299">
+        <ele>380</ele>
+        <time>2026-12-08T13:34:11.565000Z</time>
+      </trkpt>
+      <trkpt lat="49.925374" lon="11.547446">
+        <ele>380.2</ele>
+        <time>2026-12-08T13:34:21.573000Z</time>
+      </trkpt>
+      <trkpt lat="49.925574" lon="11.547406">
+        <ele>380.2</ele>
+        <time>2026-12-08T13:34:41.890000Z</time>
+      </trkpt>
+      <trkpt lat="49.925906" lon="11.547379">
+        <ele>379.5</ele>
+        <time>2026-12-08T13:35:16.539000Z</time>
+      </trkpt>
+      <trkpt lat="49.926278" lon="11.547533">
+        <ele>377.9</ele>
+        <time>2026-12-08T13:35:58.346000Z</time>
+      </trkpt>
+      <trkpt lat="49.926779" lon="11.547826">
+        <ele>374.3</ele>
+        <time>2026-12-08T13:36:58.978000Z</time>
+      </trkpt>
+      <trkpt lat="49.927144" lon="11.548059">
+        <ele>372</ele>
+        <time>2026-12-08T13:37:43.314000Z</time>
+      </trkpt>
+      <trkpt lat="49.927433" lon="11.548244">
+        <ele>370.4</ele>
+        <time>2026-12-08T13:38:17.730000Z</time>
+      </trkpt>
+      <trkpt lat="49.927838" lon="11.548323">
+        <ele>368.9</ele>
+        <time>2026-12-08T13:39:01.760000Z</time>
+      </trkpt>
+      <trkpt lat="49.928281" lon="11.548461">
+        <ele>367.8</ele>
+        <time>2026-12-08T13:39:49.142000Z</time>
+      </trkpt>
+      <trkpt lat="49.92849" lon="11.548635">
+        <ele>367.5</ele>
+        <time>2026-12-08T13:40:13.595000Z</time>
+      </trkpt>
+      <trkpt lat="49.928569" lon="11.548444">
+        <ele>367.3</ele>
+        <time>2026-12-08T13:40:28.567000Z</time>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

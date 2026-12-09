@@ -10,17 +10,5 @@
                 </LineString>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="7">
-            <name>Valletta Meadow</name>
-            <Point id="6">
-                <coordinates>8.419083,44.86142,153.4</coordinates>
-            </Point>
-        </Placemark>
-        <Placemark id="9">
-            <name>View of the Alps</name>
-            <Point id="8">
-                <coordinates>8.426278,44.865893,160.0</coordinates>
-            </Point>
-        </Placemark>
     </Document>
 </kml>
